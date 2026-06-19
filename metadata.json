@@ -1,0 +1,6 @@
+{
+  "name": "Coffee De Janeiro",
+  "description": "A travel-inspired specialty coffee brand blending beach aesthetics, global coffee culture, and creative human connection: From Bean to Beach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
